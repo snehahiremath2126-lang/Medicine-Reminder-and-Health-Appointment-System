@@ -1,0 +1,15 @@
+{
+  "name": "medicine-reminder-backend",
+  "version": "1.0.0",
+  "description": "Express + SQLite backend for the Medicine Reminder and Health Appointment System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
